@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6f0054/v1
+canonical_location: https://kanripo.org/bkk/KR6f0054/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勝鬘經記
+  identifiers:
+    alt_id:
+    - T85n2761
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2761.xml
+    old_id: T85n2761
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0054_000.yaml, hash: 'sha256:e82a9ab509c7fd257018bdc872b2ca7316cef72e337e387c6dd8d05778c4bab7'}
+  - {seq: 1, filename: KR6f0054_001.yaml, hash: 'sha256:701928304f5c82cc416571badc49a2c353ed1360d653929e9522c07541f4b30c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0054_001.markers.yaml, hash: 'sha256:7f33f4ae5bc162187ac47a6026a3a457b9bb53621d4b4334c8b719a959cd5623'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0054_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12042
+  label: 勝鬘義記
+  type: juan
+  level: 1
+hash: sha256:bfcf3b09cc6f4c2ca7cc9df1780d6262501fc7bb272ce4a7dbd3cd146d47aa53
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
